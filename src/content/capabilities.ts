@@ -30,7 +30,7 @@ export const capabilities: Capability[] = [
     ],
     proof: [
       "Architected a K12 learning coach community from scratch: one codebase, three platforms",
-      "Led the desktop web expansion: architecture decision record, 16 scoped tickets, no changes to the native apps",
+      "Led the desktop web expansion: architecture decision record, 16 scoped tickets, native app behavior unchanged",
       "Shipped React Native apps for iOS and Android from an Expo EAS monorepo at Bison Technologies",
     ],
   },

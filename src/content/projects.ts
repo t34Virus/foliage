@@ -158,13 +158,13 @@ const allProjects: Project[] = [
       "Real-time messaging with attachments and private document previews, events, groups, a resource library, push notifications and content moderation.",
       "Coach matching by shared interests and ZIP-code proximity.",
       "Custom UNA CMS modules for a redesigned email and notification system, with versioned schema migrations.",
-      "Led the desktop web expansion with React Native for Web: wrote the architecture decision record, scoped the work into 16 tickets, and built the desktop shell without changing the native apps.",
+      "Led the desktop web expansion with React Native for Web: wrote the architecture decision record, scoped the work into 16 tickets, and built the desktop shell, keeping native app behavior unchanged.",
     ],
     howItWorks: [
       {
         part: "One codebase, three platforms",
         detail:
-          "The app is React Native with Expo, built for iOS and Android with EAS. For desktop web I compared React Native for Web, a separate React app and a shared-core monorepo in an architecture decision record, and chose React Native for Web: the browser runs the same business logic, with web-only files where the desktop needs its own layout, so the native apps stay untouched.",
+          "The app is React Native with Expo, built for iOS and Android with EAS. For desktop web I compared React Native for Web, a separate React app and a shared-core monorepo in an architecture decision record, and chose React Native for Web: the browser runs the same business logic, with web-only files and platform checks where the desktop needs its own layout, so the native apps behave exactly as before.",
       },
       {
         part: "A Laravel layer between the app and the CMS",
