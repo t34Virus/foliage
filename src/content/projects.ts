@@ -452,9 +452,9 @@ const allProjects: Project[] = [
     title: "G400 and G800 Launch",
     madeAt: "Spinifex Group",
     summary:
-      "A hybrid launch of Gulfstream's new G400 and G800 at its world headquarters in Savannah, Georgia, produced with George P. Johnson for the audience on site and a global livestream.",
+      "A hybrid launch of Gulfstream's new G400 and G800 at its world headquarters in Savannah, Georgia, produced with George P. Johnson for the on-site audience and a global livestream.",
     capabilities: ["interactive-experiences", "engineering-leadership"],
-    role: "Software Development Lead, on site",
+    role: "Software Development Lead, on-site",
     platform: ["Surface tablet"],
     tech: ["Angular", "Electron"],
     // No "Recognition" row: the 2022 MUSE Platinum went to the launch, not to Teresa (2026-11-17: "make sure it
@@ -498,9 +498,9 @@ const allProjects: Project[] = [
         "/media/images/gulfstream-g400-g800-launch-5.jpg",
         "/media/images/gulfstream-g400-g800-launch-6.jpg",
         // Her own phone footage from on site, cut silent with location data stripped.
-        { src: "/media/videos/gulfstream-g400-g800-launch-clip-1.mp4", poster: "/media/posters/gulfstream-g400-g800-launch-clip-1.jpg", label: "On site, 2021: demo content on the fuselage, run from the sales tablet" },
-        { src: "/media/videos/gulfstream-g400-g800-launch-clip-2.mp4", poster: "/media/posters/gulfstream-g400-g800-launch-clip-2.jpg", label: "On site, 2021: G400 range and cruise speed, run from the sales tablet" },
-        { src: "/media/videos/gulfstream-g400-g800-launch-clip-3.mp4", poster: "/media/posters/gulfstream-g400-g800-launch-clip-3.jpg", label: "On site, 2021: the hangar display" },
+        { src: "/media/videos/gulfstream-g400-g800-launch-clip-1.mp4", poster: "/media/posters/gulfstream-g400-g800-launch-clip-1.jpg", label: "On-site, 2021: demo content on the fuselage, run from the sales tablet" },
+        { src: "/media/videos/gulfstream-g400-g800-launch-clip-2.mp4", poster: "/media/posters/gulfstream-g400-g800-launch-clip-2.jpg", label: "On-site, 2021: G400 range and cruise speed, run from the sales tablet" },
+        { src: "/media/videos/gulfstream-g400-g800-launch-clip-3.mp4", poster: "/media/posters/gulfstream-g400-g800-launch-clip-3.jpg", label: "On-site, 2021: the hangar display" },
       ],
     },
   },
@@ -515,11 +515,13 @@ const allProjects: Project[] = [
     summary:
       "HARMAN's automotive showcase at CES 2020, built with George P. Johnson: a physical and digital experience for its in-car audio and digital cockpit technology, with a LinkedIn Live broadcast straight from the story space.",
     capabilities: ["interactive-experiences", "engineering-leadership"],
-    role: "Software Development Lead, on site", // Teresa, 2026-12-02: "CES 2020 Experience was also on-site."
+    role: "Software Development Lead, on-site", // Teresa, 2026-12-02: "CES 2020 Experience was also on-site."
     // Unity with a web layer on top (Teresa, 2026-11-17); MQTT ("I used MQTT for the Harman project", 2026-11-19)
     tech: ["Unity", "JavaScript", "MQTT"],
     challenge:
       "Create a CES experience that grabbed attendees' attention and imagination in person, and use the event space as a studio to test reaching a virtual audience.",
+    // Teresa, 2026-12-02: "CES Harman had 5 independent installations per vehicle brand ... different, interchangable content".
+    built: ["Five independent installations, one per vehicle brand, with different, interchangeable content."],
     results: ["The LinkedIn Live session from the physical story space reached 14,563 unique viewers."],
     credit: "Photos and video: George P. Johnson",
     aiUse: HANDWRITTEN,
@@ -546,6 +548,8 @@ const allProjects: Project[] = [
     client: "Cummins",
     title: "2.0 Engine Interactive",
     madeAt: "Inhance Digital",
+    // Teresa, 2026-12-02: "the Cummins projects were all at expos as well. ConExpo was one of them", then "Remove Expo
+    // for Cummins 2.0", so this one doesn't mention an expo (ConExpo and IAA still do).
     summary: "An international interactive marketing campaign for Cummins on-highway engines.",
     capabilities: ["interactive-experiences", "cross-platform-apps"], // cross-platform added at her request, 2026-11-17
     role: "Lead developer",
@@ -574,7 +578,7 @@ const allProjects: Project[] = [
     client: "Cummins",
     title: "ConExpo",
     madeAt: "Inhance Digital",
-    summary: "An interactive experience and product information tool for Cummins off-highway engine components.",
+    summary: "An interactive experience and product information tool for Cummins off-highway engine components, installed at ConExpo.",
     capabilities: ["interactive-experiences", "cross-platform-apps"], // cross-platform added at her request, 2026-11-17
     role: "Lead developer",
     platform: ["Touchscreen mural", "Surface Pro"],
@@ -601,7 +605,7 @@ const allProjects: Project[] = [
     client: "Cummins",
     title: "IAA",
     madeAt: "Inhance Digital",
-    summary: "An interactive experience and product information tool for Cummins on-highway engine components.",
+    summary: "An interactive experience and product information tool for Cummins on-highway engine components, installed at the IAA expo.",
     capabilities: ["interactive-experiences", "cross-platform-apps"], // cross-platform added at her request, 2026-11-17
     role: "Lead developer",
     platform: ["Touchscreen mural", "Surface Pro"],
@@ -633,8 +637,7 @@ const allProjects: Project[] = [
     role: "Lead developer",
     platform: ["VR"],
     tech: ["JavaScript"],
-    // Teresa, 2026-12-02: "Andersen VR is still in use as well." (2026-11-24: still in use years after delivery.)
-    results: ["Still in use years after delivery."],
+    // Teresa, 2026-12-02: "Remove still in use for Andersen VR" (after first saying it was still in use). Don't claim it.
     aiUse: HANDWRITTEN,
     media: {
       poster: "/media/posters/andersen-vr-showroom.jpg",
@@ -791,6 +794,8 @@ const allProjects: Project[] = [
       "An interactive globe for FM Global's hacker resilience story, visualizing cyber threats and tracking weather, storms and ocean currents with NOAA data.",
     capabilities: ["interactive-experiences"],
     tech: ["JavaScript"],
+    // Teresa, 2026-12-02: "FM Global Hacker Resilliance is also a permanent installation."
+    results: ["A permanent installation."],
     aiUse: HANDWRITTEN,
     media: {
       poster: "/media/posters/fm-global-hacker-resilience.jpg",
@@ -886,7 +891,7 @@ const allProjects: Project[] = [
           "The server watches ComfyUI's output folder, sends each finished portrait to every screen over Socket.IO, and clears old results so the next guest starts fresh.",
       },
       {
-        part: "Easy to run on site",
+        part: "Easy to run on-site",
         detail:
           "Button labels and theme images live in a JSON file that the content editor saves through the server, so changes need no rebuild. A launcher script starts ComfyUI on the NVIDIA GPU, and electron-builder packages the app and its server as a Windows installer.",
       },

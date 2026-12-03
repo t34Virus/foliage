@@ -86,6 +86,8 @@ export const experience: Job[] = [
     company: "Inhance Digital Corporation",
     dates: "Nov 2015 - Nov 2019",
     summary:
+      // Teresa, 2026-12-02: the Andersen Windows sales platform she worked on is still in use; whether its VR
+      // iteration is, she doesn't know, so the VR Showroom page makes no such claim.
       "Lead developer for long-running interactive sales platforms for Cummins and Andersen Windows, both still in use, and builder of experiences for 10+ Fortune 500 companies.",
     tech: ["WebVR", "Google VR", "Unity", "iOS", "Perforce", "Server-side scripting"],
   },
