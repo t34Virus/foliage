@@ -82,7 +82,8 @@ export const experience: Job[] = [
     tech: ["Angular", "Kubernetes", "AWS", "Unity", "Bitbucket", "Lottie", "Vue.js", "Docker"],
   },
   {
-    title: "Software Engineer",
+    // Teresa, 2026-12-03: her title was Web Developer until she left (lead developer for certain clients).
+    title: "Web Developer",
     company: "Inhance Digital Corporation",
     dates: "Nov 2015 - Nov 2019",
     summary:
