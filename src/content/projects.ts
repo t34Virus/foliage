@@ -928,12 +928,19 @@ const allProjects: Project[] = [
     role: "Keynote speaker",
     challengeTitle: "The event",
     challenge:
-      "The Maui Economic Development Board's Women in Technology and STEMworks programs bring Hawaiʻi's students together each year to explore science and technology careers. I was invited to give the keynote and share my own STEM journey.",
+      "The Hawaii STEM Conference, hosted by the Maui Economic Development Board's STEMworks and Women in Technology programs, brings students, teachers and industry professionals from across the islands together each year to empower, inspire and celebrate Hawaiʻi's next generation of STEM leaders. I was invited to give the keynote and share my own STEM journey.",
     // The tag on the speaker's thank-you gift, from the three hosts whose logos are on it (her photo, 2026-12-02).
     quote: {
       text: "Mahalo for inspiring the next generation of STEM leaders in Hawaii.",
       by: "Hawaii STEM Conference, Maui Economic Development Board and Women in Technology",
     },
+    // Teresa, 2026-12-03: link the organization, and the pages that name her as the keynote speaker.
+    links: [
+      { label: "Hawaii STEM Conference", href: "https://www.hawaiistemconference.org/" },
+      { label: "Maui Now: 7th Hawaiʻi STEM Conference slated for May 6 & 7", href: "https://mauinow.com/2016/04/19/7th-hawaii-stem-conference-slated-for-may-6-7/" },
+      { label: "Maui Economic Development Board: 2016 Hawaii STEM Conference set for May 6 and 7", href: "https://www.medb.org/2016-hawaii-stem-conference-set-for-may-6-and-7/" },
+      { label: "Focus Maui Nui: Downloading knowledge, uploading service", href: "https://focusmauinui.com/2016-hawaii-stem-conference-downloading-knowledge-uploading-service/" },
+    ],
     media: {
       poster: "/media/posters/hawaii-stem-keynote.jpg",
       // Teresa, 2026-12-02: three more of her photos from the conference (the gift box, with DevLeague, and at
@@ -969,13 +976,18 @@ const allProjects: Project[] = [
     },
     challengeTitle: "The event",
     challenge:
-      "EXCITE Camp is the Maui Economic Development Board's Women in Technology day camp that introduces 7th and 8th grade girls to science and technology careers through hands-on activities with industry professionals. I spoke to the Oʻahu campers about my own path into tech.",
+      "EXCITE Camp is the Maui Economic Development Board's Women in Technology camp for 7th and 8th grade girls, built to inspire, educate and expose them to STEM careers through hands-on projects with industry professionals. I spoke to the Oʻahu campers about my own path into tech.",
     // The photos and quote were already public in Women in Technology Hawaii's own post (linked below).
     links: [
       {
         label: "Women in Technology Hawaii's post about the talk",
         href: "https://www.facebook.com/WITHawaii/posts/pfbid021g6VRrkpzYMgFHg2RA554W6bCkodwHeGzsFrV6AiMR3iaDR7Rk8JX9gw8FrGayP7l",
       },
+      // Teresa, 2026-12-03: link each organization. EXCITE Camp has no page of its own; Women in Technology runs it.
+      { label: "Women in Technology, Maui Economic Development Board", href: "https://www.medb.org/services/education-to-workforce/women-in-technology/" },
+      // Quotes her about her father teaching her to fix a motherboard (the story she told at EXCITE Camp). Teresa,
+      // 2026-12-03: add it even though it says she was pursuing a master's ("I'm returning to HPU this year").
+      { label: "Hawaii Business Magazine: 8 Ways to Get More Women Into S.T.E.M.", href: "https://www.hawaiibusiness.com/8-ways-to-get-more-women-into-s-t-e-m/" },
     ],
     // Teresa, 2026-11-18: no AI note for the camper photo's Gemini sharpening ("You don't need to add that").
     media: {

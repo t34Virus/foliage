@@ -28,6 +28,7 @@ const links: Record<string, string> = {
   Gulfstream: "/work/gulfstream-g400-g800-launch/",
   Harman: "/work/harman-ces-2020/",
   CES: "/work/harman-ces-2020/", // her CES work was HARMAN's 2020 experience (Teresa, 2026-11-17)
+  "River of Life Mission": "https://www.riveroflifemission.org/", // its own site (Teresa, 2026-12-03: link the organizations)
 };
 
 // A hidden project has no page, so its name stays plain text until the project is shown again.

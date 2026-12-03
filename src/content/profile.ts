@@ -115,7 +115,7 @@ export const community = [
   // Teresa, 2026-12-03: the LA Mission line also covers poverty alleviation and fighting addiction, and River of Life
   // Mission sits right next to it (she teams up with them as an LA Mission ambassador when visiting Hawaii).
   "Volunteer Ambassador, Los Angeles Mission: meal service on Skid Row, poverty alleviation and fighting addiction",
-  "River of Life Mission, Downtown Honolulu: as a Los Angeles Mission ambassador, I team up with them when visiting Hawaiʻi",
+  "River of Life Mission, Downtown Honolulu, which has served free meals to Oʻahu's people in need for 40 years: as a Los Angeles Mission ambassador, I team up with them when visiting Hawaiʻi",
   "Volunteer, Temple Emanuel of Beverly Hills: weekly delivery of 120 sack lunches through the Hollywood Food Coalition",
 ];
 
