@@ -321,9 +321,10 @@ const allProjects: Project[] = [
     client: "IBM Security",
     title: "Sounds of Security",
     madeAt: "Spinifex Group",
-    // Teresa, 2026-11-19: "the Sounds of Security was attached to hardware as well". She didn't name the hardware.
+    // Teresa, 2026-11-19: "the Sounds of Security was attached to hardware as well". 2026-12-02: "I was not on site
+    // for Sounds of Security but it was an installation as well that responded to a sound board." Never say on site.
     summary:
-      "An interactive audio installation, connected to physical hardware, presenting cybersecurity strategy as a composition: expertise, services and technology in harmony.",
+      "An interactive audio installation that responded to a sound board, presenting cybersecurity strategy as a composition: expertise, services and technology in harmony.",
     capabilities: ["interactive-experiences", "engineering-leadership"],
     role: "Software Development Lead",
     tech: ["Angular", "Kubernetes", "Python (Django)", "WebGL"],
@@ -512,7 +513,7 @@ const allProjects: Project[] = [
     summary:
       "HARMAN's automotive showcase at CES 2020, built with George P. Johnson: a physical and digital experience for its in-car audio and digital cockpit technology, with a LinkedIn Live broadcast straight from the story space.",
     capabilities: ["interactive-experiences", "engineering-leadership"],
-    role: "Software Development Lead",
+    role: "Software Development Lead, on site", // Teresa, 2026-12-02: "CES 2020 Experience was also on-site."
     // Unity with a web layer on top (Teresa, 2026-11-17); MQTT ("I used MQTT for the Harman project", 2026-11-19)
     tech: ["Unity", "JavaScript", "MQTT"],
     challenge:
@@ -781,7 +782,9 @@ const allProjects: Project[] = [
     client: "FM Global",
     title: "Hacker Resilience",
     madeAt: "Inhance Digital",
-    summary: "An interactive globe visualizing cyber threats for FM Global's hacker resilience story.",
+    // Teresa, 2026-12-02: the globe used NOAA data "to track the weather, storms, ocean currents".
+    summary:
+      "An interactive globe for FM Global's hacker resilience story, visualizing cyber threats and tracking weather, storms and ocean currents with NOAA data.",
     capabilities: ["interactive-experiences"],
     tech: ["JavaScript"],
     aiUse: HANDWRITTEN,
@@ -907,9 +910,25 @@ const allProjects: Project[] = [
     challengeTitle: "The event",
     challenge:
       "The Maui Economic Development Board's Women in Technology and STEMworks programs bring Hawaii's students together each year to explore science and technology careers. I was invited to give the keynote and share my own STEM journey.",
+    // The tag on the speaker's thank-you gift, from the three hosts whose logos are on it (her photo, 2026-12-02).
+    quote: {
+      text: "Mahalo for inspiring the next generation of STEM leaders in Hawaii.",
+      by: "Hawaii STEM Conference, Maui Economic Development Board and Women in Technology",
+    },
     media: {
       poster: "/media/posters/hawaii-stem-keynote.jpg",
-      images: ["/media/images/hawaii-stem-keynote-1.jpg", "/media/images/hawaii-stem-keynote-2.jpg"],
+      // Teresa, 2026-12-02: three more of her photos from the conference (the gift box, with DevLeague, and at
+      // the Marriott on Maui), saved without metadata. No AI: the Marriott photo was sharpened with a classic
+      // unsharp mask at her request, and the other attendee's name badge in the DevLeague photo is blurred.
+      images: [
+        "/media/images/hawaii-stem-keynote-1.jpg",
+        "/media/images/hawaii-stem-keynote-2.jpg",
+        "/media/images/hawaii-stem-gift.jpg",
+        "/media/images/hawaii-stem-devleague.jpg",
+        "/media/images/hawaii-stem-marriott.jpg",
+      ],
+      // Each photo's width / height: the two square photos and the gift box share the first row's height.
+      galleryColumns: "1fr 1fr 1.778fr",
     },
   },
 
