@@ -636,7 +636,7 @@ const allProjects: Project[] = [
     madeAt: "Inhance Digital",
     summary: "A virtual reality showroom for Andersen Windows.",
     capabilities: ["interactive-experiences"],
-    role: "Lead developer",
+    role: "Lead developer", // Teresa, 2026-12-03: "I was leading for Andersen VR"
     platform: ["VR"],
     tech: ["JavaScript"],
     // Teresa, 2026-12-02: "Remove still in use for Andersen VR" (after first saying it was still in use). Don't claim it.
