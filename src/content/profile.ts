@@ -18,7 +18,7 @@ export const profile = {
     "10+ years in software and nearly 8 years of interactive, 3D and VR work, shipping React, React Native and TypeScript products from installations and sales tools for Fortune 500 brands and a generative AI kiosk on Google Gemini to a K12 learning community on iOS, Android and web.",
   bio: [
     "I'm a senior software engineer and creative technologist in Los Angeles, with 10+ years in software and nearly 8 years of interactive, 3D and VR work, much of it at the experiential agencies Inhance Digital and Spinifex Group. I build software people use in the real world: touchscreen murals and iPad sales tools for Fortune 500 brands, show-floor installations at CES, a permanent installation I initiated for Gulfstream, generative AI photo kiosks for live activations, healthcare automation for major health systems, and most recently a cross-platform community app for K12 learning coaches that I architected from scratch.",
-    "I've also led teams. I managed a team of 11 at Glossi and served as acting Head of Technology at Spinifex Group, where I oversaw delivery for 20+ enterprise clients. I'm CompTIA CySA+ and Splunk Core Certified, so security is part of how I build, not an afterthought.",
+    "I've also led teams. I managed a team of 11 at Glossi and served as acting Head of Technology at Spinifex Group, where I oversaw delivery for 20+ enterprise clients. For the installations I build, I write the documentation and product guides (most extensively for Cummins), train the presenters and staff who run them, and provide ongoing support for the permanent ones. I'm CompTIA CySA+ and Splunk Core Certified, so security is part of how I build, not an afterthought.",
   ],
 };
 
@@ -113,6 +113,9 @@ export const recognition = [
 export const community = [
   "Volunteer Ambassador, Los Angeles Mission: meal service on Skid Row",
   "Volunteer, Temple Emanuel of Beverly Hills: weekly delivery of 120 sack lunches through the Hollywood Food Coalition",
+  // Teresa, 2026-12-02: she goes when she's in Hawaii (not often; she lives in LA), committed to poverty alleviation
+  // and fighting drug abuse. She approved this one line for the portfolio.
+  "Volunteer, River of Life Mission, downtown Honolulu: poverty alleviation and fighting drug abuse, whenever I'm back in Hawaiʻi",
 ];
 
 export const clients = [
