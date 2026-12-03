@@ -478,7 +478,9 @@ const allProjects: Project[] = [
           "The G400 arrived through a launch film with Hollywood-level CGI, placing Gulfstream's president in a virtual hangar with an aircraft that didn't exist yet, shot on green screen from the plane's 3D production data. Then a CGI teaser of the G800 handed off to the real jet, towed through the audience to the stage for a nose-to-nose reveal.",
       },
     ],
+    // Teresa, 2026-12-02: "Gulfstream is a permanent installation I initiated." (2026-11-24: still in use years after delivery.)
     results: [
+      "A permanent installation I initiated: the sales demo is still in use years after the launch.",
       "More than 40,000 live viewers, and another 400,000 views afterward across Gulfstream's website and social channels.",
       "The launch won Platinum at the 2022 MUSE Creative Awards.",
     ],
@@ -631,6 +633,8 @@ const allProjects: Project[] = [
     role: "Lead developer",
     platform: ["VR"],
     tech: ["JavaScript"],
+    // Teresa, 2026-12-02: "Andersen VR is still in use as well." (2026-11-24: still in use years after delivery.)
+    results: ["Still in use years after delivery."],
     aiUse: HANDWRITTEN,
     media: {
       poster: "/media/posters/andersen-vr-showroom.jpg",
@@ -909,7 +913,7 @@ const allProjects: Project[] = [
     role: "Keynote speaker",
     challengeTitle: "The event",
     challenge:
-      "The Maui Economic Development Board's Women in Technology and STEMworks programs bring Hawaii's students together each year to explore science and technology careers. I was invited to give the keynote and share my own STEM journey.",
+      "The Maui Economic Development Board's Women in Technology and STEMworks programs bring Hawaiʻi's students together each year to explore science and technology careers. I was invited to give the keynote and share my own STEM journey.",
     // The tag on the speaker's thank-you gift, from the three hosts whose logos are on it (her photo, 2026-12-02).
     quote: {
       text: "Mahalo for inspiring the next generation of STEM leaders in Hawaii.",
@@ -936,12 +940,12 @@ const allProjects: Project[] = [
   // 8th grade girls). Quote from the camp's post, with "tells" corrected to "tell" and light punctuation.
   {
     slug: "excite-camp-oahu-talk",
-    client: "EXCITE Camp, Oahu",
+    client: "EXCITE Camp, Oʻahu",
     title: "Talk: It's Better to Be Smart",
     madeAt: "Maui Economic Development Board",
     madeAtLabel: "Hosted by",
     summary:
-      "A talk for middle school girls at EXCITE Camp on Oahu about how I got into tech: tinkering with my dad, building my first website at 12, and never once thinking technology was just for boys.",
+      "A talk for middle school girls at EXCITE Camp on Oʻahu about how I got into tech: tinkering with my dad, building my first website at 12, and never once thinking technology was just for boys.",
     capabilities: ["engineering-leadership"],
     role: "Speaker",
     quote: {
@@ -950,7 +954,7 @@ const allProjects: Project[] = [
     },
     challengeTitle: "The event",
     challenge:
-      "EXCITE Camp is the Maui Economic Development Board's Women in Technology day camp that introduces 7th and 8th grade girls to science and technology careers through hands-on activities with industry professionals. I spoke to the Oahu campers about my own path into tech.",
+      "EXCITE Camp is the Maui Economic Development Board's Women in Technology day camp that introduces 7th and 8th grade girls to science and technology careers through hands-on activities with industry professionals. I spoke to the Oʻahu campers about my own path into tech.",
     // The photos and quote were already public in Women in Technology Hawaii's own post (linked below).
     links: [
       {

@@ -12,10 +12,12 @@ export const profile = {
   },
   // No resume PDF is published (Teresa, 2026-11-16): visitors request it by email.
   resumeRequest: "mailto:hello@alohateresa.com?subject=Resume%20request",
+  // Teresa, 2026-12-02: "10+ years in software and nearly 8 years of interactive, 3D and VR work" is the accurate count
+  // (Inhance, Spinifex, Glossi's Unreal 3D work and OLG; not Olive AI, Bison or Stride). Never claim 10+ years of it.
   intro:
-    "10+ years shipping React, React Native and TypeScript products, from interactive sales tools for Fortune 500 brands and a generative AI kiosk on Google Gemini to a K12 learning community on iOS, Android and web.",
+    "10+ years in software and nearly 8 years of interactive, 3D and VR work, shipping React, React Native and TypeScript products from installations and sales tools for Fortune 500 brands and a generative AI kiosk on Google Gemini to a K12 learning community on iOS, Android and web.",
   bio: [
-    "I'm a senior software engineer and creative technologist in Los Angeles. I've spent more than ten years building software people use in the real world, much of it experiential: touchscreen murals and iPad sales tools for Fortune 500 brands, show-floor installations at CES, generative AI photo kiosks for live activations, healthcare automation for major health systems, and most recently a cross-platform community app for K12 learning coaches that I architected from scratch.",
+    "I'm a senior software engineer and creative technologist in Los Angeles, with 10+ years in software and nearly 8 years of interactive, 3D and VR work, much of it at the experiential agencies Inhance Digital and Spinifex Group. I build software people use in the real world: touchscreen murals and iPad sales tools for Fortune 500 brands, show-floor installations at CES, a permanent installation I initiated for Gulfstream, generative AI photo kiosks for live activations, healthcare automation for major health systems, and most recently a cross-platform community app for K12 learning coaches that I architected from scratch.",
     "I've also led teams. I managed a team of 11 at Glossi and served as acting Head of Technology at Spinifex Group, where I oversaw delivery for 20+ enterprise clients. I'm CompTIA CySA+ and Splunk Core Certified, so security is part of how I build, not an afterthought.",
   ],
 };
@@ -76,7 +78,7 @@ export const experience: Job[] = [
     company: "Spinifex Group",
     dates: "Nov 2019 - Jan 2022",
     summary:
-      "Acting Head of Technology, overseeing delivery for 20+ enterprise clients and events including CES, the LA Auto Show and Gulfstream's G400 and G800 launch.",
+      "Acting Head of Technology, overseeing delivery for 20+ enterprise clients and events including CES, the LA Auto Show and Gulfstream's G400 and G800 launch. Initiated and built Gulfstream's permanent sales installation, still in use.",
     tech: ["Angular", "Kubernetes", "AWS", "Unity", "Bitbucket", "Lottie", "Vue.js", "Docker"],
   },
   {
@@ -84,7 +86,7 @@ export const experience: Job[] = [
     company: "Inhance Digital Corporation",
     dates: "Nov 2015 - Nov 2019",
     summary:
-      "Lead developer for long-running interactive sales platforms for Cummins and Andersen Windows, and builder of experiences for 10+ Fortune 500 companies.",
+      "Lead developer for long-running interactive sales platforms for Cummins and Andersen Windows, both still in use, and builder of experiences for 10+ Fortune 500 companies.",
     tech: ["WebVR", "Google VR", "Unity", "iOS", "Perforce", "Server-side scripting"],
   },
 ];
@@ -96,7 +98,7 @@ export const certifications = [
 
 // No degree was conferred: always describe this as coursework.
 export const education = {
-  school: "Hawaii Pacific University",
+  school: "Hawaiʻi Pacific University",
   detail: "B.S. Computer Science coursework | 139 credits | Dean's List | Upsilon Pi Epsilon honor society",
 };
 
