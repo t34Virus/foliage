@@ -111,11 +111,11 @@ export const recognition = [
 ];
 
 export const community = [
-  "Volunteer Ambassador, Los Angeles Mission: meal service on Skid Row",
+  // Teresa, 2026-12-03: the LA Mission line also covers poverty alleviation and fighting addiction, and River of Life
+  // Mission sits right next to it (she teams up with them as an LA Mission ambassador when visiting Hawaii).
+  "Volunteer Ambassador, Los Angeles Mission: meal service on Skid Row, poverty alleviation and fighting addiction",
+  "River of Life Mission, Downtown Honolulu: as a Los Angeles Mission ambassador, I team up with them when visiting Hawaiʻi",
   "Volunteer, Temple Emanuel of Beverly Hills: weekly delivery of 120 sack lunches through the Hollywood Food Coalition",
-  // Teresa, 2026-12-02: she goes when she's in Hawaii (not often; she lives in LA), committed to poverty alleviation
-  // and fighting drug abuse. She approved this one line for the portfolio.
-  "River of Life Mission, Downtown Honolulu: as a Los Angeles Mission ambassador, I team up with them when visiting Hawaiʻi, for poverty alleviation and fighting addiction",
 ];
 
 export const clients = [

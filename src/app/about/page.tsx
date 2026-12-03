@@ -49,7 +49,8 @@ export default function AboutPage() {
           <ul>{recognition.map((r) => <li key={r}>{r}</li>)}</ul>
         </div>
         <div>
-          <h2 className={styles.heading}>Community</h2>
+          {/* Teresa, 2026-12-03: "note my 200+ community service hours" (LA Mission, with Temple Emanuel on top). */}
+          <h2 className={styles.heading}>Community: 200+ volunteer hours</h2>
           <ul>{community.map((c) => <li key={c}>{c}</li>)}</ul>
         </div>
       </div>
