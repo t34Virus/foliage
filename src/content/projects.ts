@@ -243,7 +243,9 @@ const allProjects: Project[] = [
       "A team of 11 engineers, QA, 3D artists and front-end contractors was shipping without shared engineering standards, which showed up as deployment issues and downtime, on infrastructure that was always on and expensive.",
     built: [
       "Introduced engineering standards where there were none: Git workflows, branching strategy, pull requests and ticketing, across GitHub and AWS CodeCommit.",
-      "Moved infrastructure from always-on EC2 instances to an on-demand, auto-scaling model.",
+      // Teresa, 2026-12-02: "Glossi should be part of this... for 3D work". Facts from her master resume.
+      "Ran Unreal Engine 5 on AWS cloud instances streamed to the browser with Pixel Streaming, and moved them from always-on to on-demand auto-scaling with shared spare capacity, cutting cold-boot waits from 45 minutes to 4.",
+      "Led the platform's \"2.0\" rebuild, known that way because it replaced everything: consolidated two platforms into one AWS pipeline, ported Unreal Blueprints to C++, moved assets to S3 and retired two paid third-party services.",
       "Stayed hands-on as a developer while acting as the engineering liaison between departments, users and stakeholders.",
     ],
     results: [
